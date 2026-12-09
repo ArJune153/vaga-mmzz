@@ -6,17 +6,11 @@
       <br><b class="text2">✨การันตีผู้ใช้งานจริงนับล้านยูสเซอร์ ลูกค้าใหม่ เพิ่มอัตราการชนะ ทันที !!</b>
     </div>
     <div class="button-container">
-    <a href="https://lin.ee/ukpnVDO" class="custom-button1">
+    <a href="https://lin.ee/rWC0kYs" class="custom-button1">
         <i class="fas fa-user-plus"></i>  <!-- ไอคอนสมัครสมาชิก -->
         สมัครสมาชิก
     </a>
 </div>
-
-    <div class="video-section"> 
-    <video autoplay muted loop playsinline controls style="width: 100%; border-radius: 12px;"> 
-      <source :src="require('@/assets/New_York_360p_compressed.mp4')" type="video/mp4" /> 
-    </video> 
-  </div>
 
     <div class="online-all">
   <div class="user-online-status">
@@ -29,7 +23,7 @@
         <div class="card-container">
     <!-- Card 1 -->
     <div class="card">
-      <a href="https://lin.ee/ukpnVDO">
+      <a href="https://lin.ee/rWC0kYs">
         <div class="card-description">
           <img class="img-game1"/>
           <!-- เพิ่มข้อความ "มาแรง" ที่มุมขวาบน -->
@@ -41,7 +35,7 @@
   </div>
     
     <div class="card">
-      <a href="https://lin.ee/ukpnVDO">
+      <a href="https://lin.ee/rWC0kYs">
         <div class="card-description">
           <img class="img-game2"/>
           <div class="badge">HOT</div>
@@ -52,7 +46,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/ukpnVDO">
+      <a href="https://lin.ee/rWC0kYs">
         <div class="card-description">
           <img class="img-game3" />
           <div class="badge">HOT</div>
@@ -63,7 +57,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/ukpnVDO">
+      <a href="https://lin.ee/rWC0kYs">
         <div class="card-description">
           <img class="img-game4"/>
           <div class="badge">HOT</div>
@@ -74,7 +68,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/ukpnVDO">
+      <a href="https://lin.ee/rWC0kYs">
         <div class="card-description">
           <img class="img-game5"/>
           <div class="badge">HOT</div>
@@ -85,7 +79,7 @@
     </div>
 
     <div class="card">
-      <a href="https://lin.ee/ukpnVDO">
+      <a href="https://lin.ee/rWC0kYs">
         <div class="card-description">
           <img class="img-game6" />
           <div class="badge">HOT</div>
